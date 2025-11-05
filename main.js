@@ -34,7 +34,7 @@ function createWindow() {
 app.on("ready", () => {
   createWindow();
 
-  //兼容核心代码 1
+  //兼容核心代码
   app.on("activate", () => {
     if (BrowserWindow.getAllWindows().length === 0) createWindow();
   });
